@@ -1,0 +1,53 @@
+#work {
+    background: #F4F6FC;
+    padding: 128px 0;
+}
+
+#work .work-left-wrapper h5 {
+    font-family: "Poppins", sans-serif;
+    font-size: 48px;
+    font-weight: 500;
+    line-height: 64px;
+    width: 405px;
+}
+
+#work .work-left-wrapper p {
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    line-height: 28px;
+    width: 405px;
+}
+
+#work .work-left-wrapper h6 {
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 32px;
+    width: 244px;
+    color: #2405F2;
+}
+
+#work .work-left-wrapper span {
+    margin: 0 auto;
+    padding-left: 16px;
+}
+
+#work .box h5 {
+    font-family: "Poppins", sans-serif;
+    font-size: 32px;
+    line-height: 48px;
+    font-weight: 500;
+    width: 328px;
+    margin-top: 16px;
+    margin-bottom: 8px;
+    color: #282938;
+}
+
+#work .box p {
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    line-height: 28px;
+    width: 303px;
+    color: #282938;
+    margin-bottom: 48px;
+}
